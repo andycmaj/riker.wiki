@@ -1,4 +1,4 @@
-```
+
 ```
  cat ~/.riker/config.json
 {
